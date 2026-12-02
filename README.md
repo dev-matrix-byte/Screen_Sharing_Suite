@@ -25,3 +25,9 @@ A high-performance Desktop application built using Python and PyQt5 for streamin
    ```bash
    git clone [https://github.com/YOUR_USERNAME/android-screen-mirror-hub.git](https://github.com/YOUR_USERNAME/android-screen-mirror-hub.git)
    cd android-screen-mirror-hub
+2. **Installing Dependencies:**
+   ```bash
+   pip install -r requirements.txt
+3. **RUN:**
+   ```bash
+   python3 main.py
