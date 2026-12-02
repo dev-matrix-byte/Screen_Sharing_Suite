@@ -31,3 +31,7 @@ A high-performance Desktop application built using Python and PyQt5 for streamin
 3. **RUN:**
    ```bash
    python3 main.py
+########-NOTE-######### 
+External system tools (not installed via pip):
+-> adb (Android Debug Bridge, required in PATH)
+-> scrcpy (optional, for the native high-FPS mirroring engine)
