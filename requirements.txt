@@ -1,0 +1,7 @@
+# Python dependencies for Screen_Sharing_Suite (Python 3.8+)
+PyQt5>=5.15.0
+Pillow>=9.0.0
+
+# Note: External system tools (not installed via pip):
+# - adb (Android Debug Bridge, required in PATH)
+# - scrcpy (optional, for the native high-FPS mirroring engine)
